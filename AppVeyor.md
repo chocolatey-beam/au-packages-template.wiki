@@ -22,3 +22,7 @@ Its advisable to disable build on push request as build will generally block due
 > Secure variables are not decoded during Pull Request builds which prevents someone from submitting PR with malicious build script displaying those variables
 
 Go to your Github repository settings - _Repository Settings -> Webhooks_ - and edit the AppVeyor hook then uncheck _Pull request_.
+
+## Notes
+
+* If you don't want to always use latest AU release you can specify the [AU version in the appveyor.yml](https://github.com/majkinetor/au/blob/master/appveyor_default.yml#L14) that you want to use. On the other hand if you always want to use development version specify AU branch name here.
