@@ -25,4 +25,4 @@ In order to create gist under your user name you need to give the plugin your gi
 
 ## [Report](https://github.com/majkinetor/au/blob/master/AU/Plugins/Report.ps1)
 
-## [RunInfo](https://github.com/majkinetor/au/blob/master/AU/Plugins/Runinfo.ps1)
+## [RunInfo](https://github.com/majkinetor/au/blob/master/AU/Plugins/RunInfo.ps1)
