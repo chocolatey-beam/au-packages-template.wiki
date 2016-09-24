@@ -17,7 +17,7 @@ In order to create gist under your user name you need to give the plugin your gi
 ## [Git](https://github.com/majkinetor/au/blob/master/AU/Plugins/Git.ps1)
 
 * To use it locally, just ensure `git push` doesn't require credentials and dont set any environment variables. 
-* To use on build server, specify `$Env:username` and `$Env:password`. If you host git repository on Github its preferable to use personal access token. You can use the same token as with gist as long as _public repo_ scope is activated.
+* To use on build server such as [[AppVeyor]], specify `$Env:username` and `$Env:password`. If you host git repository on Github its preferable to use personal access token. You can use the same token as with gist as long as _public repo_ scope is activated.
 
 ## [Mail](https://github.com/majkinetor/au/blob/master/AU/Plugins/Mail.ps1)
 
