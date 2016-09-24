@@ -10,7 +10,7 @@ Follow the steps outlined here to set all up:
   * Ensure _Skip branches without appveyor.yml_ is checked.
   * Click Save.
 
-This is enough to make AppVeyor run the build. If you want to it to use all AU plugins you need to [encrypt secure variables](https://www.appveyor.com/docs/build-configuration/#secure-variables). Go to [encrypt tool](https://ci.appveyor.com/tools/encrypt) and log in, then:
+This is enough to make AppVeyor run the build. If you want to it to use all AU plugins you need to edit [appveyor.yml environment](https://github.com/majkinetor/au/blob/master/appveyor_default.yml#L12-L34) use [secure variables](https://www.appveyor.com/docs/build-configuration/#secure-variables). Go to [encrypt tool](https://ci.appveyor.com/tools/encrypt) and log in, then:
 
 * Get encrypted values for
   * github password or api token
