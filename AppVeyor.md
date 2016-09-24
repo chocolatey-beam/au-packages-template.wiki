@@ -19,5 +19,7 @@ This is enough to make AppVeyor run the build. If you want to it to use all AU p
   * Chocolatey API key
 * Edit the appveyor.yml to add those values in.
 
+Its advisable to disable build on push request as build will generally block due to the way AppVeyor handles secrets:
+> Secure variables are not decoded during Pull Request builds which prevents someone from submitting PR with malicious build script displaying those variables
 
-Its advisable to disable build on push request as build will generally block due to the way AppVeyor handles secrets. Go to Repository Settings -> Webhooks and edit the appveyor hook and uncheck _Pull request_.
+Go to your Github repository settings - _Repository Settings -> Webhooks_ - and edit the AppVeyor hook then uncheck _Pull request_.
