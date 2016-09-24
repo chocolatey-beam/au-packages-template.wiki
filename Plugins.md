@@ -21,7 +21,8 @@ To set up plugin to create gist under your user name you need to give it your gi
 
 ## [Mail](https://github.com/majkinetor/au/blob/master/AU/Plugins/Mail.ps1)
 
-* If you use Google mail for error notifications on a build server such as AppVeyor, Google may block authentication from unknown device. To receive those emails enable less secure apps - see [Allowing less secure apps to access your account](https://support.google.com/accounts/answer/6010255?hl=en). In any case, do not use your private email for this but create a new Google account and redirect its messages to your private one. This wont affect you if you run the scripts from your own machine from which you usually access the email.
+* If you use Google mail for error notifications on a build server such as AppVeyor, Google may block authentication from unknown device. To receive those emails enable less secure apps - see [Allowing less secure apps to access your account](https://support.google.com/accounts/answer/6010255?hl=en). 
+* If you do not want to use your private email for this, create a new Google account and redirect its messages to your private one. This wont affect you if you run the scripts from your own machine from which you usually access the email.
 
 ## [Report](https://github.com/majkinetor/au/blob/master/AU/Plugins/Report.ps1)
 
