@@ -13,3 +13,12 @@ In order to create gist under your user name you need to give the plugin your gi
 * Create [Github personal access token](https://help.github.com/articles/creating-an-access-token-for-command-line-use/) and **make sure token has _gist_ scope selected**. Authenticating with username and password isn't supported for security reasons. Set it as `$Env:github_api_key` environment variable.
 
 [Find all gists Update-AUPackages.md gists](https://gist.github.com/search?utf8=%E2%9C%93&q=Update-AUPackages.md&ref=searchresults)
+
+## [Git](https://github.com/majkinetor/au/blob/master/AU/Plugins/Git.ps1)
+
+* To use it locally, just ensure `git push` doesn't require credentials.
+* To use on build server, specify `$Env:username` and `$Env:password`. If you host git repository on Github its preferable to use personal access token. You can use the same token as with gist as long as _public repo_ scope is activated.
+
+## [Mail](https://github.com/majkinetor/au/blob/master/AU/Plugins/Mail.ps1)
+
+* If you use Google mail for error notifications on a build server such as AppVeyor, Google may block authentication from unknown device. To receive those emails enable less secure apps - see [Allowing less secure apps to access your account](https://support.google.com/accounts/answer/6010255?hl=en). In any case, do not use your private email for this but create a new Google account and redirect its messages to your private one. This wont affect you if you run the scripts from your own machine from which you usually access the email.
