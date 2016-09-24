@@ -6,7 +6,7 @@ Default [update_all.ps1](https://github.com/majkinetor/au/blob/master/update_all
 
 ## [Gist](https://github.com/majkinetor/au/blob/master/AU/Plugins/Gist.ps1)
 
-In order to create gist under your user name you need to give the plugin your gist id.
+To set up plugin to create gist under your user name you need to give it your gist id and authentication:
 
 * Log into https://gist.github.com with the user you want to use.
 * Create an empty gist (secret or not). Grab the id at the end of it - `https://gist.github.com/name/{id}`. Set it as `$Env:gist_id` environment variable.
