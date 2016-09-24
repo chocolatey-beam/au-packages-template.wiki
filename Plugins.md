@@ -12,7 +12,7 @@ To set up plugin to create gist under your user name you need to give it your gi
 * Create an empty gist (secret or not). Grab the id at the end of it - `https://gist.github.com/name/{id}`. Set it as `$Env:gist_id` environment variable.
 * Create [Github personal access token](https://help.github.com/articles/creating-an-access-token-for-command-line-use/) and **make sure token has _gist_ scope selected**. Authenticating with username and password isn't supported for security reasons. Set it as `$Env:github_api_key` environment variable.
 
-[Find all gists Update-AUPackages.md gists](https://gist.github.com/search?utf8=%E2%9C%93&q=Update-AUPackages.md&ref=searchresults)
+[Find all Update-AUPackages.md gists](https://gist.github.com/search?utf8=%E2%9C%93&q=Update-AUPackages.md&ref=searchresults)
 
 ## [Git](https://github.com/majkinetor/au/blob/master/AU/Plugins/Git.ps1)
 
