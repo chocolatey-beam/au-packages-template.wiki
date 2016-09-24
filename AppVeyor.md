@@ -16,7 +16,7 @@ This is enough to make AppVeyor run the build. If you want to it to use all AU p
   * github password or api token
   * email password if you use email for notifications
   * Chocolatey API key
-* Edit the appveyor.yml to add those values in.
+* Edit the appveyor.yml to add those values in and also fill in all other non-secure variables.
 
 Its advisable to disable build on push request as build will generally block due to the way AppVeyor handles secrets:
 > Secure variables are not decoded during Pull Request builds which prevents someone from submitting PR with malicious build script displaying those variables
