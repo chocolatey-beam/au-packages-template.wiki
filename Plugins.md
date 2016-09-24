@@ -28,3 +28,6 @@ In order to create gist under your user name you need to give the plugin your gi
 Plugin supports multiple templates and each can have its own parameters. Currently [markdown](https://github.com/majkinetor/au/blob/master/AU/Plugins/Report/markdown.ps1) and [text](https://github.com/majkinetor/au/blob/master/AU/Plugins/Report/text.ps1) template are included. 
 
 ## [RunInfo](https://github.com/majkinetor/au/blob/master/AU/Plugins/RunInfo.ps1)
+
+Run this plugin as the last one to save all other info produced during the run.
+To load it for inspection use `$info = Import-CliXml update_info.xml`.
