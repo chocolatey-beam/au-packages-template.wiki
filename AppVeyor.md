@@ -1,4 +1,4 @@
-You can make AU updater run on AppVeyor. For this to work you must create account and then provide the `appveyor.yaml` file in the package repository root. AU provides an AppVeyor [build template](https://github.com/majkinetor/au/blob/master/appveyor_default.yml) that you can rename and use.
+You can make AU updater run on AppVeyor. For this to work you must create account and then create the `appveyor.yaml` file in the package repository root. AU provides an AppVeyor [build template](https://github.com/majkinetor/au/blob/master/appveyor_default.yml) that you can rename and use.
 
 Follow the steps outlined here to set all up:
 
