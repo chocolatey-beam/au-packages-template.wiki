@@ -26,7 +26,7 @@ To set up plugin to create gist under your user name you need to give it your gi
 
 ## [Report](https://github.com/majkinetor/au/blob/master/AU/Plugins/Report.ps1)
 
-Plugin supports multiple templates and each can have its own parameters. Currently [markdown](https://github.com/majkinetor/au/blob/master/AU/Plugins/Report/markdown.ps1) and [text](https://github.com/majkinetor/au/blob/master/AU/Plugins/Report/text.ps1) template are included. 
+Plugin supports multiple templates and each can have its own parameters. Currently [markdown](https://github.com/majkinetor/au/blob/master/AU/Plugins/Report/markdown.ps1) and [text](https://github.com/majkinetor/au/blob/master/AU/Plugins/Report/text.ps1) templates are included. 
 
 ## [RunInfo](https://github.com/majkinetor/au/blob/master/AU/Plugins/RunInfo.ps1)
 
