@@ -1,7 +1,23 @@
-You can make AU updater run on AppVeyor.
+You can make AU updater run on AppVeyor. For this to work you must create account and then provide the `appveyor.yaml` file in the package repository root.
 
-Here are some notes on AppVeyor usage:
+Follow the steps outlined here to set all up:
 
-- Once you have account, AppVeyor build is enabled by providing the `appveyor.yaml` file in the package repository root.
-- To be able to use the same setup on both AppVeyor and local host make sure your [update_all.ps1](https://github.com/majkinetor/au/blob/master/update_all_default.ps1) script uses `update_vars.ps1`. This file defines the environment variables for the process. Those same variables should exist in `appveyor.yaml` section `environment`.
-- Its advisable to disable build on push request as build will generally block due to the way AppVeyor handles secrets. Go to Repository Settings -> Webhooks and edit the appveyor hook and uncheck _Pull request_.
+
+* Go to AppVeyor and sign up/sign in. https://ci.appveyor.com
+* Set up new AppVeyor project: https://ci.appveyor.com/projects/new
+* Go to _project settings_ and ensure the following items are set (these items cannot be configured in the yaml):
+  * In Build Schedule, set up the cron job - if we want to run this three times a day - set it like this: `5 */6 * * * *`. 
+    This ensures it runs at 06:05, 12:05, and 18:05.
+  * Ensure _Skip branches without appveyor.yml_ is checked.
+  * Click Save.
+
+This is enough to make AppVeyor run the build. If you want to it to use all AU plugins you need to [encrypt secure variables](https://www.appveyor.com/docs/build-configuration/#secure-variables). Go to [encrypt tool](https://ci.appveyor.com/tools/encrypt) and log in, then:
+
+* Get encrypted values for
+  * github password or api token
+  * email password if you use email for notifications
+  * Chocolatey API key
+* Edit the appveyor.yml to add those values in.
+
+
+Its advisable to disable build on push request as build will generally block due to the way AppVeyor handles secrets. Go to Repository Settings -> Webhooks and edit the appveyor hook and uncheck _Pull request_.
