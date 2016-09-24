@@ -1,6 +1,6 @@
 # Plugins
 
-[AU plugins](https://github.com/majkinetor/au/blob/master/AU/Plugins) are configured using parameters you pass in the [HashTable] contained in the Options under the key that is named by the plugin. The AU will then call `PluginName.ps1` and pass it `$Options.PluginName`.
+[AU plugins](https://github.com/majkinetor/au/blob/master/AU/Plugins) are configured using parameters passed in the [HashTable] contained in the Options under the key that is named by the plugin. The AU will then call `PluginName.ps1` and pass it `$Options.PluginName`.
 
 Default [update_all.ps1](https://github.com/majkinetor/au/blob/master/update_all_default.ps1) uses environment variables to configure some options. If you use [[AppVeyor]] set those variables in the `appveyor.yml` and to run it locally use [update_vars.ps1](https://github.com/majkinetor/au/blob/master/update_vars_default.ps1).
 
