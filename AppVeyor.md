@@ -27,4 +27,4 @@ Go to your Github repository settings - _Repository Settings -> Webhooks_ - and 
 
 ## Notes
 
-* If you don't want to always use the latest AU release you can specify the [AU version in the appveyor.yml]((https://github.com/majkinetor/au/blob/master/appveyor_default.yml#L14) that you want to use.
+* If you don't want to always use the latest AU release you can specify the [AU version in the appveyor.yml](https://github.com/majkinetor/au-packages-template/blob/master/appveyor.yml#L14) that you want to use.
