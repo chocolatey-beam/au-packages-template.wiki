@@ -1,6 +1,8 @@
-You can make AU updater run on AppVeyor. For this to work you must create account and then create the `appveyor.yaml` file in the package repository root. AU provides an AppVeyor [build template](https://github.com/majkinetor/au/blob/master/appveyor_default.yml) that you can rename and use.
+You can make AU updater run on AppVeyor. 
 
-Follow the steps outlined here to set all up:
+For this to work you must create account and then create the `appveyor.yaml` file in the package repository root. AU provides an AppVeyor [build template](https://github.com/majkinetor/au-packages-template/blob/master/appveyor.yml) that you can use to quickly get started.
+
+Follow the steps outlined here to set it all up:
 
 * Go to AppVeyor and sign up/sign in. https://ci.appveyor.com
 * Set up new AppVeyor project: https://ci.appveyor.com/projects/new
@@ -10,13 +12,13 @@ Follow the steps outlined here to set all up:
   * Ensure _Skip branches without appveyor.yml_ is checked.
   * Click Save.
 
-This is enough to make AppVeyor run the build. If you want to it to use all AU plugins you need to edit [appveyor.yml environment](https://github.com/majkinetor/au/blob/master/appveyor_default.yml#L12-L34) and create [secure variables](https://www.appveyor.com/docs/build-configuration/#secure-variables). Go to [encrypt tool](https://ci.appveyor.com/tools/encrypt) and log in, then:
+This is enough to make AppVeyor run the build. If you want to it to use all AU plugins you need to edit [appveyor.yml environment](https://github.com/majkinetor/au-packages-template/blob/master/appveyor.yml#L12-L34) and create [secure variables](https://www.appveyor.com/docs/build-configuration/#secure-variables). Go to [encrypt tool](https://ci.appveyor.com/tools/encrypt) and log in, then:
 
 * Get encrypted values for
-  * github password or api token
-  * email password if you use email for notifications
+  * Github password or api token
+  * Email password if you use email for notifications
   * Chocolatey API key
-* Edit the appveyor.yml to add those values in and also fill in all other non-secure variables.
+* Edit the `appveyor.yml` to add those values in and also fill in all other non-secure variables.
 
 Its advisable to disable build on push request as some plugins will fail due to the way AppVeyor handles secrets:
 > Secure variables are not decoded during Pull Request builds which prevents someone from submitting PR with malicious build script displaying those variables
@@ -25,4 +27,4 @@ Go to your Github repository settings - _Repository Settings -> Webhooks_ - and 
 
 ## Notes
 
-* If you don't want to always use latest AU release you can specify the [AU version in the appveyor.yml](https://github.com/majkinetor/au/blob/master/appveyor_default.yml#L14) that you want to use.
+* If you don't want to always use the latest AU release you can specify the [AU version in the appveyor.yml]((https://github.com/majkinetor/au/blob/master/appveyor_default.yml#L14) that you want to use.
