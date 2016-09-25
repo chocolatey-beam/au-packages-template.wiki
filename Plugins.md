@@ -30,5 +30,5 @@ Plugin supports multiple templates and each can have its own parameters. Current
 
 ## [RunInfo](https://github.com/majkinetor/au/blob/master/AU/Plugins/RunInfo.ps1)
 
-Run this plugin as the last one to save all other info produced during the run.
+Run this plugin as the last one to save all other info produced during the run in such way that it can be recreated as object.
 To load it for inspection use `$info = Import-CliXml update_info.xml`.
