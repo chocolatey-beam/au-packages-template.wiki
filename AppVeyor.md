@@ -15,9 +15,9 @@ Follow the steps outlined here to set it all up:
 This is enough to make AppVeyor run the build. However, if you want it to use all AU plugins you need to set few **[environment variables](https://github.com/majkinetor/au/wiki#environment-variables)**. Edit [appveyor.yml environment](https://github.com/majkinetor/au-packages-template/blob/master/appveyor.yml#L13-L40) and create [secure variables](https://www.appveyor.com/docs/build-configuration/#secure-variables). Go to [encrypt tool](https://ci.appveyor.com/tools/encrypt) and log in, then:
 
 * Get encrypted values for
-  * Github password or api token
-  * Email password if you use email for notifications
-  * Chocolatey API key
+  * Github password or api token (only if you use non anonymous Gist and/or Git plugins).
+  * Email password (ony if you use email for notifications).
+  * Chocolatey API key (mandatory).
 * Edit the `appveyor.yml` to add those values in and also fill in all other non-secure variables.
 
 Its advisable to disable build on push request as some plugins will fail due to the way AppVeyor handles secrets:
