@@ -1,5 +1,3 @@
-# AU wiki
-
 Welcome to AU wiki.
 
 Any user can edit the wiki. 
