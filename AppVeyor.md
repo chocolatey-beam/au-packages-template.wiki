@@ -16,7 +16,7 @@ This is enough to make AppVeyor run the build. However, if you want it to use al
 
 * Get encrypted values for
   * Github password or api token (only if you use non anonymous Gist and/or Git plugins).
-  * Email password (ony if you use email for notifications).
+  * Email password (only if you use email for notifications).
   * Chocolatey API key (mandatory).
 * Edit the `appveyor.yml` to add those values in and also fill in all other non-secure variables.
 
