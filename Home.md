@@ -12,3 +12,12 @@ This repository contains everything you need to quickly get started running your
 This repository may be used by people who already have existing automatic packages using [Ketarin](https://chocolatey.org/packages/ketarin)/[ChocolateyPackageUpdater](https://chocolatey.org/packages/chocolateypackageupdater) combo and want to keep them or migrate them to AU. It contains tools that are not required when using AU.
 
 See sidebar for topics.
+
+## Environment variables
+
+In [default template](https://github.com/majkinetor/au-packages-template) AU uses few environment variables to configure AU update options. Those variables are set in two places, depending on where you run the updater:
+
+* **Local run**  
+To run updater on your own machine, copy the file [update_vars_default.ps1](https://github.com/majkinetor/au-packages-template/blob/master/update_vars_default.ps1) and rename it to `update_vars.ps1`. After you set the variables here, next `update_all.ps1` run will take them into account. You are responsible for securing the access to this file.
+* **AppVeyor**
+To run updater on [[AppVeyor]], edit the [appveyor.yml](https://github.com/majkinetor/au-packages-template/blob/master/appveyor.yml) `environment` section. Use secure variables to protect sensitive data.
