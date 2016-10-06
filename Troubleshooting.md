@@ -14,4 +14,8 @@ or Internet Explorer's first-launch configuration is not complete.
 Specify the UseBasicParsing parameter and try again.
 ```
 
-Fix: `sp 'HKLM:\SOFTWARE\Policies\Microsoft\Internet Explorer\Main\' DisableFirstRunCustomize 1`
+Quick Fix: 
+
+```
+sp 'HKLM:\SOFTWARE\Policies\Microsoft\Internet Explorer\Main\' DisableFirstRunCustomize 1
+```
