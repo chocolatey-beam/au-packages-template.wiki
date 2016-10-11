@@ -19,3 +19,18 @@ Quick Fix:
 ```
 sp 'HKLM:\SOFTWARE\Policies\Microsoft\Internet Explorer\Main\' DisableFirstRunCustomize 1
 ```
+
+## Vector smash protection is enabled.
+
+If this message appears when updating the package:
+
+```
+> .\update.ps1
+ant-renamer - checking updates using au version 2016.10.7.130154
+Vector smash protection is enabled.   <----------- HERE
+nuspec version: 2.12.0.20161011
+remote version: 2.12.0
+No new version found
+```
+
+the package will get updated on its own but not when using `updateall`. Adding or removing `UseBasicParsing` to `Invoke-WebRequest` seems to solve it.
