@@ -24,11 +24,11 @@ Its advisable to disable build on push request as some plugins will fail due to 
 
 Go to your Github repository settings - _Repository Settings -> Webhooks_ - and edit the AppVeyor hook then uncheck _Pull request_.
 
-### Forcing update to specific packages
+### Forcing update of specific packages
 
 You can force update of specific packages by sending specially crafted commit message keyword:
 
-    [AV pkg1 pkg2 ... ]
+    [AU pkg1 pkg2 ... ]
 
 which will trigger
 
@@ -36,7 +36,7 @@ which will trigger
 
 that will force update for given packages. Invalid package names are ignored. 
 
-This works only if AV command is on the first commit line.
+This works only if AU command is on the first commit line.
 
 **NOTE**: In order for this not to produce and push a chocolatey package with version set to [fixed choco notation](https://github.com/majkinetor/au#force-update) you need to set the package version to lower then current `RemoteVersion` (`0.0` for example). On the other hand, if you want the fix notation, you should set the package version equal to `RemoteVersion`.
 
