@@ -24,7 +24,7 @@ Its advisable to disable build on push request as some plugins will fail due to 
 
 Go to your Github repository settings - _Repository Settings -> Webhooks_ - and edit the AppVeyor hook then uncheck _Pull request_.
 
-## Forcing update to specific packages
+### Forcing update to specific packages
 
 You can force update of specific packages by sending specially crafted commit message keyword:
 
