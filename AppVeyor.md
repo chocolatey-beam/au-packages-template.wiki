@@ -43,3 +43,7 @@ This works only if AU command is on the first commit line.
 ## Notes
 
 * If you don't want to always use the latest AU release you can specify the [AU version in the appveyor.yml](https://github.com/majkinetor/au-packages-template/blob/master/appveyor.yml#L14) that you want to use.
+
+---
+
+[Search for gist reports](https://gist.github.com/search?utf8=%E2%9C%93&q=Update-AUPackages)
