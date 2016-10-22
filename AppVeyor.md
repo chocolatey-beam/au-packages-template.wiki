@@ -27,5 +27,5 @@ Go to your Github repository settings - _Repository Settings -> Webhooks_ - and 
 ## Notes
 
 * If you don't want to always use the latest AU release you can specify the [AU version in the appveyor.yml](https://github.com/majkinetor/au-packages-template/blob/master/appveyor.yml#L14) that you want to use.
-* You can force update of specific packages by sending specially crafted commit message: `[AV pkg1 pkg2 ... ]`. This will trigger `update_all.ps1 * 'pkg1 pkg2 ...'` which will force given packages.  
+* You can force update of specific packages by sending specially crafted commit message: `[AV pkg1 pkg2 ... ]`. This will trigger `update_all.ps1 * 'pkg1 pkg2 ...'` which will force given packages. This works only if AV command is on the first commit line.  
 <br/>**SPECIAL NOTE**: In order for this not to produce and push choco package with version set to fixed choco notation you need to set version to lower on given packages (`0.0` for example).
