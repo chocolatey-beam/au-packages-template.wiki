@@ -33,4 +33,4 @@ remote version: 2.12.0
 No new version found
 ```
 
-the package will get updated on its own but not when using `updateall`. Adding or removing `UseBasicParsing` to `Invoke-WebRequest` seems to solve it.
+the package will **get updated on its own but not when using `updateall`**. Adding or removing `UseBasicParsing` to `Invoke-WebRequest` seems to solve it.
