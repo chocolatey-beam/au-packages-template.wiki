@@ -1,14 +1,15 @@
 The following page contains the list of maintainers using AU framework. If you use AU edit your page and add a link here.
 
-This is important because if you stop to maintain packages in the future, somebody else using AU can just move your AU package to its own repository and it will work. This includes [chocolatey-coreteampackages](https://github.com/chocolatey/chocolatey-coreteampackages) which uses AU and always acceps package donations. 
+This is important because if you stop to maintain packages in the future, somebody else using AU can just move your AU package to its own repository and it will work. This includes [chocolatey-coreteampackages](https://github.com/chocolatey/chocolatey-coreteampackages) which uses AU and always acceps package donations.
 
-- [chocolatey/chocolatey-coreteampackages](/chocolatey/chocolatey-coreteampackages)
-- [majkinetor/au-packages](/majkinetor/au-packages)
-- [ComFreek/chocolatey-packages](/ComFreek/chocolatey-packages)
-- [AdmiringWorm/chocolatey-packages](/AdmiringWorm/chocolatey-packages)
-- [Elderry/chocolatey-packages](/Elderry/chocolatey-packages)
-- [/jtcmedia/chocolatey-packages](/jtcmedia/chocolatey-packages)
-- [sippi90/chocolateyautomaticpackages](/sippi90/chocolateyautomaticpackages)
+- [AdmiringWorm](/AdmiringWorm/chocolatey-packages) - [report](https://gist.github.com/AdmiringWorm/747b3ede98c9404e5cb6a399595e7ad1)
+- [ComFreek](/ComFreek/chocolatey-packages)
+- [Elderry](/Elderry/chocolatey-packages) - [report](https://gist.github.com/Elderry/687b1756f34c3b9f913dfb64ed3e2ca4)
+- [chocolatey](/chocolatey/chocolatey-coreteampackages) - [report](https://gist.github.com/gep13/bd2eaa76f2a9ab739ca0544c502dca6e)
+- [jtcmedias](/jtcmedia/chocolatey-packages) - [report](https://gist.github.com/jtcmedia/8abc37a8c3b020ffdd9704a810331790)
+- [majkinetor](/majkinetor/au-packages) - [report](https://gist.github.com/majkinetor/a700c70b8847b29ebb1c918d47ee4eb1)
+- [sippi90](/sippi90/chocolateyautomaticpackages) - [report](https://gist.github.com/sippi90/a80d008be848e4754c459284f24be9fa)
+
 ---
 
 [Search for gist reports](https://gist.github.com/search?utf8=%E2%9C%93&q=Update-AUPackages)
