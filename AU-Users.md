@@ -6,3 +6,7 @@ This is important because if you stop to maintain packages in the future, somebo
 - [majkinetor/au-packages](https://github.com/majkinetor/au-packages)
 - [ComFreek/chocolatey-packages](https://github.com/ComFreek/chocolatey-packages)
 - [AdmiringWorm/chocolatey-packages](https://github.com/AdmiringWorm/chocolatey-packages)
+
+---
+
+[Search for gist reports](https://gist.github.com/search?utf8=%E2%9C%93&q=Update-AUPackages)
