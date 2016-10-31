@@ -1,6 +1,10 @@
 The following page contains the list of package maintainers which are using the AU framework. Feel free to edit this page and add a link to your AU package repository here.
 
-This information is important because if you stop to maintain packages in the future, somebody else using AU can just move your AU package to its own repository and it will work. This includes [chocolatey-coreteampackages](https://github.com/chocolatey/chocolatey-coreteampackages) which uses AU and always accepts package donations.
+This information is important for two reasons:
+- if you stop to maintain packages in the future, somebody else using AU can just move your AU package to its own repository and it will work. [Chocolatey coreteampackages](https://github.com/chocolatey/chocolatey-coreteampackages) - the largest AU repository - always accepts package donations.
+- other people can learn from your code.
+
+## Users
 
 - [AdmiringWorm](/AdmiringWorm/chocolatey-packages) - [report](https://gist.github.com/AdmiringWorm/747b3ede98c9404e5cb6a399595e7ad1)
 - [ComFreek](/ComFreek/chocolatey-packages)
