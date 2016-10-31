@@ -7,7 +7,7 @@ This is important because if you stop to maintain packages in the future, somebo
 - [ComFreek/chocolatey-packages](/ComFreek/chocolatey-packages)
 - [AdmiringWorm/chocolatey-packages](/AdmiringWorm/chocolatey-packages)
 - [Elderry/chocolatey-packages](/Elderry/chocolatey-packages)
-- [jtcmedia/Update-AUPackages.md](/jtcmedia/chocolatey-packages)
+- [/jtcmedia/chocolatey-packages](/jtcmedia/chocolatey-packages)
 - [sippi90/chocolateyautomaticpackages](/sippi90/chocolateyautomaticpackages)
 ---
 
