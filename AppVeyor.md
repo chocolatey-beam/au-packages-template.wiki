@@ -24,21 +24,31 @@ Its advisable to disable build on push request as some plugins will fail due to 
 
 Go to your Github repository settings - _Repository Settings -> Webhooks_ - and edit the AppVeyor hook then uncheck _Pull request_.
 
-### Forcing update of specific packages
+### Sending commands to AppVeyor
+
+You can send commands to build server using specific keywords on the first line of the commit message.
+
+#### Forcing update of set of packages
 
 You can force update of specific packages by sending specially crafted commit message keyword:
 
-    [AU pkg1 pkg2 ... ]
+    git commit -m '[AU pkg1 pkg2:ver2 ... pkgN ]' --allow-empty
 
 which will trigger
 
     ./update_all.ps1 -ForcedPackages 'pkg1 pkg2 ...'
 
-that will force update for given packages. Invalid package names are ignored. 
+that will force update for given packages. Invalid package names are ignored and version is optional.
 
-This works only if AU command is on the first commit line.
+**NOTE**: In order for this NOT to produce and push a chocolatey package with version set to [fixed choco notation](https://github.com/majkinetor/au#force-update) you need to set the package version to lower then current `RemoteVersion` (`0.0` for example). On the other hand, if you want the fix notation, you should set the package version equal to `RemoteVersion`.
 
-**NOTE**: In order for this not to produce and push a chocolatey package with version set to [fixed choco notation](https://github.com/majkinetor/au#force-update) you need to set the package version to lower then current `RemoteVersion` (`0.0` for example). On the other hand, if you want the fix notation, you should set the package version equal to `RemoteVersion`.
+#### Pushing specific automatic or manual packages
+
+You can push any package on any repository path using simple push command:
+
+    git commit -m '[PUSH pkg1 pkg2 ... pkgN ]' --allow-empty
+
+This will `choco pack` the package and use AU function `Push-Package` to publish it to the community repository. You are responsible for setting correct nuspec version. This will not invoke AU updater at all and will simply exit after each package is pushed. No report is available, build output should be enough.
 
 ## Notes
 
