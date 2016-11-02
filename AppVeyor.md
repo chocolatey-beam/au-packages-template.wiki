@@ -4,9 +4,9 @@ For this to work you must create account and then create the `.appveyor.yml` fil
 
 ## Setup
 
-* Go to AppVeyor and sign up/sign in. https://ci.appveyor.com
-* Set up new AppVeyor project: https://ci.appveyor.com/projects/new
-* Go to _project settings_ and ensure the following items are set (these items cannot be configured in the yaml):
+1. Go to AppVeyor and sign up/sign in. https://ci.appveyor.com
+1. Set up new AppVeyor project: https://ci.appveyor.com/projects/new
+1. Go to _project settings_ and ensure the following items are set (these items cannot be configured in the yaml):
   * In Build Schedule, set up the cron job - if we want to run this three times a day - set it like this: `5 */6 * * *`. This ensures it runs at 06:05, 12:05, and 18:05. You can use [crontab.guru](http://crontab.guru/) for help with this.
   * Ensure _Skip branches without appveyor.yml_ is checked.
   * Click Save.
