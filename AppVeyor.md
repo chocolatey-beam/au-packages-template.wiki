@@ -36,7 +36,7 @@ You can force update of specific packages by sending specially crafted commit me
 
 which will trigger
 
-    ./update_all.ps1 -ForcedPackages 'pkg1 pkg2 ...'
+    ./update_all.ps1 -ForcedPackages 'pkg1 pkg2:ver2 ...'
 
 that will force update for given packages. Invalid package names are ignored and version is optional.
 
