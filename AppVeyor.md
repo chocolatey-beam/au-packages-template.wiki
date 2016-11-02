@@ -2,7 +2,7 @@ You can make AU updater run on AppVeyor.
 
 For this to work you must create account and then create the `.appveyor.yml` file in the package repository root. AU provides an AppVeyor [build template](https://github.com/majkinetor/au-packages-template/blob/master/.appveyor.yml) that you can use to quickly get started.
 
-Follow the steps outlined here to set it all up:
+## Setup
 
 * Go to AppVeyor and sign up/sign in. https://ci.appveyor.com
 * Set up new AppVeyor project: https://ci.appveyor.com/projects/new
@@ -24,11 +24,11 @@ Its advisable to disable build on push request as some plugins will fail due to 
 
 Go to your Github repository settings - _Repository Settings -> Webhooks_ - and edit the AppVeyor hook then uncheck _Pull request_.
 
-### Sending commands to AppVeyor
+## Sending commands to AppVeyor
 
 You can send commands to build server using specific keywords on the first line of the commit message.
 
-#### Forcing update of set of packages
+### Forcing update of set of packages
 
 You can force update of specific packages by sending specially crafted commit message keyword:
 
@@ -42,7 +42,7 @@ that will force update for given packages. Invalid package names are ignored and
 
 **NOTE**: In order for this NOT to produce and push a chocolatey package with version set to [fixed choco notation](https://github.com/majkinetor/au#force-update) you need to set the package version to lower then current `RemoteVersion` (`0.0` for example). On the other hand, if you want the fix notation, you should set the package version equal to `RemoteVersion`.
 
-#### Pushing specific automatic or manual packages
+### Pushing specific automatic or manual packages
 
 You can push any package on any repository path using simple push command:
 
