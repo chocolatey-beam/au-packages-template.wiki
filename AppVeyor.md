@@ -48,7 +48,7 @@ You can push any package on any repository path using simple push command:
 
     git commit -m '[PUSH pkg1 pkg2 ... pkgN ]' --allow-empty
 
-This will `choco pack` the package and use AU function `Push-Package` to publish it to the community repository. You are responsible for setting correct nuspec version. This will not invoke AU updater at all and will simply exit after each package is pushed. No report is available, build output should be enough.
+This will `choco pack` the package and use AU function `Push-Package` to publish it to the community repository. You are responsible for setting correct nuspec version. This will not invoke AU updater at all and will simply exit after each package is pushed. No report is available, build output should be enough. Invalid package names produce warnings but build will not fail.
 
 ## Notes
 
