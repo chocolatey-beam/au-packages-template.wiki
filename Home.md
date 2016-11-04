@@ -11,9 +11,12 @@ See sidebar for topics and feel free to contribute ( any user can edit the wiki 
 
 ## Environment variables
 
-In [default template](https://github.com/majkinetor/au-packages-template) AU uses few environment variables to configure AU update options. Those variables are set in two places, depending on where you run the updater:
+In [default template](https://github.com/majkinetor/au-packages-template) AU uses few environment variables to configure AU update options. Those variables are set in two places, depending on where you run the updater. You can currently run the updater either on your own machine (local run) or using AppVeyor.
 
-* **Local run**  
+### Local run 
+
 To run updater on your own machine, copy the file [update_vars_default.ps1](https://github.com/majkinetor/au-packages-template/blob/master/update_vars_default.ps1) and rename it to `update_vars.ps1`. After you set the variables here, next `update_all.ps1` run will take them into account. You are responsible for securing the access to this file (do not include it in the repository).
-* **AppVeyor**  
+
+### AppVeyor
+
 To run updater on [[AppVeyor]], edit the [.appveyor.yml environment section](https://github.com/majkinetor/au-packages-template/blob/master/.appveyor.yml#L13-L40). Use secure variables to protect sensitive data.
