@@ -24,9 +24,11 @@ To set up plugin to create gist under your user name you need to give it your gi
 
 ## [History](https://github.com/majkinetor/au/blob/master/AU/Plugins/History.ps1)
 
-**Create update history as markdown report**. 
+**Create update history as markdown report using git log**. 
 
 Shows one date per line and all of the packages pushed to the Chocolatey community repository during that day. First letter of the package name links to report (produced by Report plugin), the rest links to actuall commit (produced by the Git plugin).
+
+This plugin requires Git plugin and that clone is done with adequate depth.
 
 ## [Mail](https://github.com/majkinetor/au/blob/master/AU/Plugins/Mail.ps1)
 
