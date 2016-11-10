@@ -35,6 +35,11 @@ Shows one date per line and all of the packages pushed to the Chocolatey communi
 * If you use Google mail for error notifications on a build server such as AppVeyor, Google may block authentication from unknown device. To receive those emails enable less secure apps - see [Allowing less secure apps to access your account](https://support.google.com/accounts/answer/6010255?hl=en). 
 * If you do not want to use your private email for this, create a new Google account and redirect its messages to your private one. This wont affect you if you run the scripts from your own machine from which you usually access the email.
 
+## [Report](https://github.com/majkinetor/au/blob/master/AU/Plugins/Report.ps1)
+
+**Create different types of reports about the current run**.
+
+The plugin saves state of all packages in a file that can be used locally or uploaded via other plugins to remote (such as Gist or Mail).
 
 ## [RunInfo](https://github.com/majkinetor/au/blob/master/AU/Plugins/RunInfo.ps1)
 
