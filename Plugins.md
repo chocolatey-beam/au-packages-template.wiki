@@ -38,7 +38,7 @@ Shows one date per line and all of the packages pushed to the Chocolatey communi
 
 ## [RunInfo](https://github.com/majkinetor/au/blob/master/AU/Plugins/RunInfo.ps1)
 
-**Saves object oriented run output to XML file**.
+**Save run info to the file and exclude sensitive information**.
 
 Run this plugin as the last one to save all other info produced during the run in such way that it can be recreated as object.
 To load it for inspection use `$info = Import-CliXml update_info.xml`.
