@@ -4,25 +4,38 @@ For this to work you must create account and then create the `.appveyor.yml` fil
 
 ## Setup
 
-1. Go to AppVeyor and sign up/sign in. https://ci.appveyor.com
-1. Set up new AppVeyor project: https://ci.appveyor.com/projects/new
-1. Go to _project settings_ and ensure the following items are set (these items cannot be configured in the yaml):
-  * In Build Schedule, set up the cron job - if we want to run this three times a day - set it like this: `5 */6 * * *`. This ensures it runs at 06:05, 12:05, and 18:05. You can use [crontab.guru](http://crontab.guru/) for help with this.
+1. Go to AppVeyor and **sign up/sign in**. https://ci.appveyor.com
+1. Set up **new AppVeyor project**: https://ci.appveyor.com/projects/new
+1. Go to _project settings_ and **ensure the following items are set** (these items cannot be configured in the yaml):
+  * In Build Schedule, set up the **cron job** - if we want to run this three times a day - set it like this: `5 */6 * * *`. This ensures it runs at 06:05, 12:05, and 18:05. You can use [crontab.guru](http://crontab.guru/) for help with this.
   * Ensure _Skip branches without appveyor.yml_ is checked.
   * Click Save.
 
 This is enough to make AppVeyor run the build. However, if you want it to use all AU plugins you need to set few **[environment variables](https://github.com/majkinetor/au/wiki#environment-variables)**. Edit [appveyor.yml environment](https://github.com/majkinetor/au-packages-template/blob/master/.appveyor.yml#L13-L40) and create [secure variables](https://www.appveyor.com/docs/build-configuration/#secure-variables). Go to [encrypt tool](https://ci.appveyor.com/tools/encrypt) and log in, then:
 
-* Get encrypted values for
+* **Get encrypted values// for
   * Github password or api token (only if you use non anonymous Gist and/or Git plugins).
   * Email password (only if you use email for notifications).
   * Chocolatey API key (mandatory).
-* Edit the `.appveyor.yml` to add those values in and also fill in all other non-secure variables.
+* **Edit the `.appveyor.yml`** to add those values in and also fill in all other non-secure variables.
 
 Its advisable to disable build on push request as some plugins will fail due to the way AppVeyor handles secrets:
 > Secure variables are not decoded during Pull Request builds which prevents someone from submitting PR with malicious build script displaying those variables
 
 Go to your Github repository settings - _Repository Settings -> Webhooks_ - and edit the AppVeyor hook then uncheck _Pull request_.
+
+### Setting up the force test project [optional]
+
+You may want to periodically invoke the force test of all or subset of packages. In this test, all packages are forced with push disabled and we can see how the packages behave during complete update procedure. 
+
+This run is done by the script [test_all.ps1]() in the repository root and it runs within its own project. This project uses the same `.appveyor.yaml` so its very quick to setup once the first project is created and set:
+
+1. **Create a new AppVeyor project** that connects to the same repository and add `test` somewhere in its name - for example, name it **au-packages Force Test**. The word _test_ in the project name will be seen when build runs and appropriate code will be executed.
+1. Create **a new gist** that will hold test results and set [environment variable](https://github.com/majkinetor/au/wiki#environment-variables) `gist_id_test`.
+1. We don't want this project to build on commit so we need to remove AppVeyor repository web hook it just created. Find the Id of the hook (_Project Settings -> Webhook URL_) and go to your Github repository settings to **deactivate this web hook**.  
+1. **Add schedule** when you want to run the test, make it different then that of updater as they will wait for eachother otherwise due to AppVeyor free account limitiations. For example, to run once a day at 4AM set to `0 4 * * *`. 
+
+You will be able to run this test manually or as a scheduled build. You can link this gist to your updater gist by specifying its URL via `UserMessage` parameter of the `Report` plugin.
 
 ## Sending commands to AppVeyor
 
