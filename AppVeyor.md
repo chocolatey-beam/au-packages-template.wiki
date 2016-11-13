@@ -2,6 +2,9 @@ You can make AU updater run on AppVeyor.
 
 For this to work you must create account and then create the `.appveyor.yml` file in the package repository root. AU provides an AppVeyor [build template](https://github.com/majkinetor/au-packages-template/blob/master/.appveyor.yml) that you can use to quickly get started.
 
+            [Setup](#setup)  -  [Setting up the force test](#setting-up-the-force-test-project-optional)  -  [Sending commands to AppVeyor](#sending-commands-to-appveyor)  -  [Notes](#notes)
+
+
 ## Setup
 
 1. Go to AppVeyor and **sign up/sign in**. https://ci.appveyor.com
