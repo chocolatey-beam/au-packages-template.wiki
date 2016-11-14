@@ -35,7 +35,7 @@ This run is done by the script [test_all.ps1]() in the repository root and it ru
 
 1. **Create a new AppVeyor project** that connects to the same repository and add `test` somewhere in its name - for example, name it **au-packages Force Test**. The word _test_ in the project name will be seen when build runs and appropriate code will be executed.
 1. Create **a new gist** that will hold test results and set [environment variable](https://github.com/majkinetor/au/wiki#environment-variables) `gist_id_test`.
-1. We don't want this project to build on commit so we need to remove AppVeyor repository web hook it just created. Find the Id of the hook (_Project Settings -> Webhook URL_) and go to your Github repository settings to **deactivate this web hook**.  
+1. We don't want this project to build on commit as it will block the main updater, so we need to remove AppVeyor repository web hook it just created. Find the Id of the hook (_Project Settings -> Webhook URL_) and go to your Github repository settings to **deactivate this web hook**.  
 1. **Add schedule** when you want to run the test, make it different then that of updater as they will wait for eachother otherwise due to AppVeyor free account limitiations. For example, to run once a day at 4AM set to `0 4 * * *`. 
 
 You will be able to run this test manually or as a scheduled build. You can link this gist to your updater gist by specifying its URL via `UserMessage` parameter of the `Report` plugin.
