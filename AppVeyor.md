@@ -9,7 +9,7 @@ For this to work you must create account and then create the `.appveyor.yml` fil
 
 1. Go to AppVeyor and **sign up/sign in**. https://ci.appveyor.com
 1. Set up **new AppVeyor project**: https://ci.appveyor.com/projects/new
-1. Go to _project settings_ and **ensure the following items are set** (these items cannot be configured in the yaml):
+1. Go to _project settings_ and **ensure the following items are set** (these items cannot be configured in the yaml file):
   * In Build Schedule, set up the **cron job** - if we want to run this three times a day - set it like this: `5 */6 * * *`. This ensures it runs at 06:05, 12:05, and 18:05. You can use [crontab.guru](http://crontab.guru/) for help with this.
   * Ensure _Skip branches without appveyor.yml_ is checked.
   * Click Save.
@@ -31,7 +31,7 @@ Go to your Github repository settings - _Repository Settings -> Webhooks_ - and 
 
 You may want to periodically invoke the force test of all or subset of packages. In this test, all packages are forced with push disabled and we can see how the packages behave during complete update procedure. 
 
-This run is done by the script [test_all.ps1]() in the repository root and it runs within its own project. This project uses the same `.appveyor.yaml` so its very quick to setup once the first project is created and set:
+This run is done by the script [test_all.ps1]() in the repository root and it runs within its own project. This project uses the same `.appveyor.yml` so its very quick to setup once the first project is created and set:
 
 1. **Create a new AppVeyor project** that connects to the same repository and add `test` somewhere in its name - for example, name it **au-packages Force Test**. The word _test_ in the project name will be seen when build runs and appropriate code will be executed.
 1. Create **a new gist** that will hold test results and set [environment variable](https://github.com/majkinetor/au/wiki#environment-variables) `gist_id_test`.
