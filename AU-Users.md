@@ -16,7 +16,7 @@ This information is important for two reasons:
 - [sippi90](/sippi90/chocolateyautomaticpackages) - [report](https://gist.github.com/sippi90/a80d008be848e4754c459284f24be9fa)
 - [mikecole](/mikecole/chocolatey-packages) - [report](https://gist.github.com/fc383d2a7d15fa7825ca98990d04357a)
 - [BBTSoftwareAG](/BBTSoftwareAG/chocolatey-packages) - [report](https://gist.github.com/bbtsoftware/b601bc1e0835054f4df23310100983ee)
-- [Thilas](Thilas/chocolatey-packages) - [report](https://gist.github.com/Thilas/c09573f2f23bc2aa904d90ff63de2cfe)
+- [Thilas](/Thilas/chocolatey-packages) - [report](https://gist.github.com/Thilas/c09573f2f23bc2aa904d90ff63de2cfe)
 
 ---
 
