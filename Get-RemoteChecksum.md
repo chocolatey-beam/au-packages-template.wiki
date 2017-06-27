@@ -1,19 +1,20 @@
+# Get-RemoteChecksum
 
-NAME
+## NAME
     Get-RemoteChecksum
     
-SYNOPSIS
+## SYNOPSIS
     Download file from internet and calculate its checksum
     
     
-SYNTAX
+## SYNTAX
     Get-RemoteChecksum [[-Url] <String>] [[-Algorithm] <Object>] [<CommonParameters>]
     
     
-DESCRIPTION
+## DESCRIPTION
     
 
-PARAMETERS
+## PARAMETERS
     -Url <String>
         
         Required?                    false
@@ -36,12 +37,12 @@ PARAMETERS
         OutBuffer, PipelineVariable, and OutVariable. For more information, see 
         about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216). 
     
-INPUTS
+## INPUTS
     
-OUTPUTS
+## OUTPUTS
     
     
-RELATED LINKS
+## RELATED LINKS
 
 
 
