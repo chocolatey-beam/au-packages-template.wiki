@@ -1,33 +1,34 @@
+# Push-Package
 
-NAME
+## NAME
     Push-Package
     
-SYNOPSIS
+## SYNOPSIS
     Push latest created package to the Chocolatey community repository.
     
     
-SYNTAX
+## SYNTAX
     Push-Package [<CommonParameters>]
     
     
-DESCRIPTION
+## DESCRIPTION
     The function uses they API key from the file api_key in current or parent directory, environment variable
     or cached nuget API key.
     
 
-PARAMETERS
+## PARAMETERS
     <CommonParameters>
         This cmdlet supports the common parameters: Verbose, Debug,
         ErrorAction, ErrorVariable, WarningAction, WarningVariable,
         OutBuffer, PipelineVariable, and OutVariable. For more information, see 
         about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216). 
     
-INPUTS
+## INPUTS
     
-OUTPUTS
+## OUTPUTS
     
     
-RELATED LINKS
+## RELATED LINKS
 
 
 
