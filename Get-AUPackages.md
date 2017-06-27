@@ -1,16 +1,17 @@
+# Get-AUPackages
 
-NAME
+## NAME
     Get-AUPackages
     
-SYNOPSIS
+## SYNOPSIS
     Get AU packages
     
     
-SYNTAX
+## SYNTAX
     Get-AUPackages [[-Name] <String[]>] [<CommonParameters>]
     
     
-DESCRIPTION
+## DESCRIPTION
     Returns list of directories that have update.ps1 script in them and package name
     doesn't start with the '_' char (unpublished packages, not considered by Update-AUPackages
     function).
@@ -19,7 +20,7 @@ DESCRIPTION
     the current directory.
     
 
-PARAMETERS
+## PARAMETERS
     -Name <String[]>
         
         Required?                    false
@@ -34,9 +35,9 @@ PARAMETERS
         OutBuffer, PipelineVariable, and OutVariable. For more information, see 
         about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216). 
     
-INPUTS
+## INPUTS
     
-OUTPUTS
+## OUTPUTS
     
     -------------------------- EXAMPLE 1 --------------------------
     
@@ -57,7 +58,7 @@ OUTPUTS
     
     
     
-RELATED LINKS
+## RELATED LINKS
 
 
 ***NOTE:*** This documentation has been automatically generated from `Get-Help Get-AUPackages -Full`.
