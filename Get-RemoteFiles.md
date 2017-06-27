@@ -1,16 +1,17 @@
+# Get-RemoteFiles 
 
-NAME
+## NAME
     Get-RemoteFiles
     
-SYNOPSIS
+## SYNOPSIS
     Get Latest URL32 and/or URL64 into tools directxory.
     
     
-SYNTAX
+## SYNTAX
     Get-RemoteFiles [-Purge] [-NoSuffix] [[-FileNameBase] <String>] [[-FileNameSkip] <Int32>] [[-Algorithm] <String>] [<CommonParameters>]
     
     
-DESCRIPTION
+## DESCRIPTION
     This function will download the binaries pointed to by $Latest.URL32 and $Latest.URL34.
     The function is used to embed binaries into the Chocolatey package.
     
@@ -19,7 +20,7 @@ DESCRIPTION
     e.g. `gi *_x32.exe`.
     
 
-PARAMETERS
+## PARAMETERS
     -Purge [<SwitchParameter>]
         Delete existing file having $Latest.FileType extension.
         Otherwise, when state of the package remains after the update, older installers
@@ -76,12 +77,12 @@ PARAMETERS
         OutBuffer, PipelineVariable, and OutVariable. For more information, see 
         about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216). 
     
-INPUTS
+## INPUTS
     
-OUTPUTS
+## OUTPUTS
     
     
-RELATED LINKS
+## RELATED LINKS
 
 
 
