@@ -2,41 +2,41 @@
 
 
 ## NAME
-    Update-Package
+`Update-Package`
     
 ## SYNOPSIS
-    Update automatic package
+Update automatic package
     
     
 ## SYNTAX
-    Update-Package [-NoCheckUrl] [-NoCheckChocoVersion] [[-ChecksumFor] <String>] [[-Timeout] <Int32>] [-Force] [-NoHostOutput] [[-Result] <String>] 
-    [<CommonParameters>]
+`Update-Package [-NoCheckUrl] [-NoCheckChocoVersion] [[-ChecksumFor] <String>] 
+[[-Timeout] <Int32>] [-Force] [-NoHostOutput] [[-Result] <String>] [<CommonParameters>]`
     
     
 ## DESCRIPTION
-    This function is used to perform necessary updates to the specified files in the package.
-    It shouldn't be used on its own but must be part of the script which defines two functions:
-    
-    - au_SearchReplace
-      The function should return HashTable where keys are file paths and value is another HashTable
-      where keys and values are standard search and replace strings
-    - au_GetLatest
-      Returns the HashTable where the script specifies information about new Version, new URLs and
-      any other data. You can refer to this variable as the $Latest in the script.
-      While Version is used to determine if updates to the package are needed, other arguments can
-      be used in search and replace patterns or for whatever purpose.
-    
-    With those 2 functions defined, calling Update-Package will:
-    
-    - Call your au_GetLatest function to get the remote version and other information.
-    - If remote version is higher then the nuspec version, function will:
-        - Check the returned URLs, Versions and Checksums (if defined) for validity (unless NoCheckXXX variables are specified)
-        - Download files and calculate checksum(s), (unless already defined or ChecksumFor is set to 'none')
-        - Update the nuspec with the latest version
-        - Do the necessary file replacements
-        - Pack the files into the nuget package
-    
-    You can also define au_BeforeUpdate and au_AfterUpdate functions to integrate your code into the update pipeline.
+This function is used to perform necessary updates to the specified files in the package.
+It shouldn't be used on its own but must be part of the script which defines two functions:
+
+- au_SearchReplace
+    The function should return HashTable where keys are file paths and value is another HashTable
+    where keys and values are standard search and replace strings
+- au_GetLatest
+    Returns the HashTable where the script specifies information about new Version, new URLs and
+    any other data. You can refer to this variable as the $Latest in the script.
+    While Version is used to determine if updates to the package are needed, other arguments can
+    be used in search and replace patterns or for whatever purpose.
+
+With those 2 functions defined, calling Update-Package will:
+
+- Call your au_GetLatest function to get the remote version and other information.
+- If remote version is higher then the nuspec version, function will:
+    - Check the returned URLs, Versions and Checksums (if defined) for validity (unless NoCheckXXX variables are specified)
+    - Download files and calculate checksum(s), (unless already defined or ChecksumFor is set to 'none')
+    - Update the nuspec with the latest version
+    - Do the necessary file replacements
+    - Pack the files into the nuget package
+
+You can also define au_BeforeUpdate and au_AfterUpdate functions to integrate your code into the update pipeline.
     
 
 ## PARAMETERS
