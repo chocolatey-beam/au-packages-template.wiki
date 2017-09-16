@@ -18,6 +18,7 @@ This information is important for two reasons:
 - [BBTSoftwareAG](/BBTSoftwareAG/chocolatey-packages) - [report](https://gist.github.com/bbt-bot/b601bc1e0835054f4df23310100983ee)
 - [Thilas](/Thilas/chocolatey-packages) - [report](https://gist.github.com/Thilas/c09573f2f23bc2aa904d90ff63de2cfe)
 - [Pauby](/pauby/chocopackages) - [report](https://gist.github.com/pauby/e3b29a09c77246998b82c9ad33f4be4a)
+- [JourneyOver](/JourneyOver/chocolatey-packages)
 ---
 
 [Search for gist reports](https://gist.github.com/search?utf8=%E2%9C%93&q=Update-AUPackages)
