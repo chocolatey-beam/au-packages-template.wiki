@@ -10,7 +10,7 @@ Update automatic package
     
 ## SYNTAX
 `Update-Package [-NoCheckUrl] [-NoCheckChocoVersion] [[-ChecksumFor] <String>] 
-[[-Timeout] <Int32>] [-Force] [-NoHostOutput] [[-Result] <String>] [<CommonParameters>]`
+[[-Timeout] <Int32>] [[-IncludeStream] <Array>] [-Force] [-NoHostOutput] [[-Result] <String>] [<CommonParameters>]`
     
     
 ## DESCRIPTION
@@ -74,6 +74,16 @@ You can also define au_BeforeUpdate and au_AfterUpdate functions to integrate yo
         Required?                    false
         Position?                    2
         Default value                0
+        Accept pipeline input?       false
+        Accept wildcard characters?  false
+        
+    -IncludeStream <Array>
+        Stream(s) to process, either a string or an array. If omitted, all streams are processed.
+        A single stream is required when `Force` is specified.
+        
+        Required?                    false
+        Position?                    named
+        Default value                False
         Accept pipeline input?       false
         Accept wildcard characters?  false
         
