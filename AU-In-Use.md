@@ -9,7 +9,7 @@ This information is important for two reasons:
 - [AdmiringWorm](/AdmiringWorm/chocolatey-packages) - [report](https://gist.github.com/AdmiringWorm/747b3ede98c9404e5cb6a399595e7ad1)
 - [ComFreek](/ComFreek/chocolatey-packages)
 - [Elderry](/Elderry/chocolatey-packages) - [report](https://gist.github.com/Elderry/687b1756f34c3b9f913dfb64ed3e2ca4)
-- [chocolatey](/chocolatey/chocolatey-coreteampackages) - [report](https://gist.github.com/gep13/bd2eaa76f2a9ab739ca0544c502dca6e)
+- [chocolatey](/chocolatey/chocolatey-coreteampackages) - [report](https://gist.github.com/choco-bot/a14b1e5bfaf70839b338eb1ab7f8226f)
 - [jtcmedias](/jtcmedia/chocolatey-packages) - [report](https://gist.github.com/jtcmedia/8abc37a8c3b020ffdd9704a810331790)
 - [majkinetor](/majkinetor/au-packages) - [report](https://gist.github.com/majkinetor/a700c70b8847b29ebb1c918d47ee4eb1)
 - [pascalberger](/pascalberger/chocolatey-packages) - [report](https://gist.github.com/pascalberger/95bd06a2adf814823623f01cf4a7f871)
