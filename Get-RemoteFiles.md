@@ -12,7 +12,7 @@
     
     
 ## DESCRIPTION
-    This function will download the binaries pointed to by $Latest.URL32 and $Latest.URL34.
+    This function will download the binaries pointed to by $Latest.URL32 and $Latest.URL64.
     The function is used to embed binaries into the Chocolatey package.
     
     The function will keep original remote file name but it will add suffix _x32 or _x64.
