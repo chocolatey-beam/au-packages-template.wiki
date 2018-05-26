@@ -4,7 +4,7 @@
     Get-RemoteFiles
     
 ## SYNOPSIS
-    Get Latest URL32 and/or URL64 into tools directxory.
+    Get Latest URL32 and/or URL64 into tools directory.
     
     
 ## SYNTAX
