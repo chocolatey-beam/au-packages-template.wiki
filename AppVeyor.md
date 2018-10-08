@@ -69,4 +69,5 @@ This will `choco pack` the package and use AU function `Push-Package` to publish
 ## Notes
 
 * If you don't want to always use the latest AU release you can specify the [AU version in the appveyor.yml](https://github.com/majkinetor/au-packages-template/blob/master/.appveyor.yml#L14) that you want to use.
+* AppVeyor secrets are not decrypted on branches which means some of the AU features do not work on branches (for example gist plugin).
 
