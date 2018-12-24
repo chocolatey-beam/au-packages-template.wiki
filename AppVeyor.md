@@ -10,7 +10,7 @@ For this to work you must create account and then create the `.appveyor.yml` fil
 1. Go to AppVeyor and **sign up/sign in**. https://ci.appveyor.com
 1. Set up **new AppVeyor project**: https://ci.appveyor.com/projects/new
 1. Go to _project settings_ and **ensure the following items are set** (these items cannot be configured in the yaml file):
-    * In Build Schedule, set up the **cron job** - if we want to run this three times a day - set it like this: `5 */8 * * *`. This ensures it runs at 06:05, 12:05, and 18:05. You can use [crontab.guru](http://crontab.guru/) for help with this.
+    * In Build Schedule, set up the **cron job** (a.k.a. Scheduled Build) - if we want to run this three times a day - set it like this: `5 */8 * * *`. This ensures it runs at 06:05, 12:05, and 18:05. You can use [crontab.guru](http://crontab.guru/) for help with this. Note that you may need to [contact AppVeyor team to enable cron job](https://www.appveyor.com/blog/2017/11/08/sheduled-builds-for-free-accounts/).
     * Ensure _Skip branches without appveyor.yml_ is checked.
     * Click Save.
 
