@@ -10,9 +10,9 @@ For this to work you must create account and then create the `.appveyor.yml` fil
 1. Go to AppVeyor and **sign up/sign in**. https://ci.appveyor.com
 1. Set up **new AppVeyor project**: https://ci.appveyor.com/projects/new
 1. Go to _project settings_ and **ensure the following items are set** (these items cannot be configured in the yaml file):
-  * In Build Schedule, set up the **cron job** - if we want to run this three times a day - set it like this: `5 */8 * * *`. This ensures it runs at 06:05, 12:05, and 18:05. You can use [crontab.guru](http://crontab.guru/) for help with this.
-  * Ensure _Skip branches without appveyor.yml_ is checked.
-  * Click Save.
+    * In Build Schedule, set up the **cron job** - if we want to run this three times a day - set it like this: `5 */8 * * *`. This ensures it runs at 06:05, 12:05, and 18:05. You can use [crontab.guru](http://crontab.guru/) for help with this.
+    * Ensure _Skip branches without appveyor.yml_ is checked.
+    * Click Save.
 
 This is enough to make AppVeyor run the build. However, if you want it to use all AU plugins you need to set few **[environment variables](https://github.com/majkinetor/au/wiki#environment-variables)**. Edit [appveyor.yml environment](https://github.com/majkinetor/au-packages-template/blob/master/.appveyor.yml#L13-L40) and create [secure variables](https://www.appveyor.com/docs/build-configuration/#secure-variables). Go to [encrypt tool](https://ci.appveyor.com/tools/encrypt) and log in, then:
 
