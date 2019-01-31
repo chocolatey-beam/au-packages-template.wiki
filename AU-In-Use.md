@@ -20,6 +20,7 @@ This information is important for two reasons:
 - [Pauby](/pauby/chocopackages) - [report](https://gist.github.com/pauby/e3b29a09c77246998b82c9ad33f4be4a)
 - [JourneyOver](/JourneyOver/chocolatey-packages) - [report](https://gist.github.com/JourneyOver/508bb89c4cc35b67842940c60310532b)
 - [joachimschmidt557](/joachimschmidt557/chocolatey-packages-manual-automatic) - [report](https://gist.github.com/joachimschmidt557/8a2f24b529db5159a7c189c3b4ccd9a4)
+- [mkevenaar](/mkevenaar/chocolatey-packages) - [report](https://gist.github.com/mkevenaar/675e3f672bda54270f8d7f5415f9374d)
 ---
 
 [Search for gist reports](https://gist.github.com/search?utf8=%E2%9C%93&q=Update-AUPackages)
