@@ -7,7 +7,7 @@ This repository contains everything you need to quickly get started running your
 * Fork https://github.com/chocolatey/chocolatey-packages-template  
 This repository may be used by people who already have existing automatic packages using [Ketarin](https://chocolatey.org/packages/ketarin)/[ChocolateyPackageUpdater](https://chocolatey.org/packages/chocolateypackageupdater) combo and want to keep them or migrate them to AU. It contains tools that are not required when using AU.
 
-After you forked one of the two repositories, rename it to something like `chocolatey-packages` (on GitHub - go into Settings, Repository name and rename) and clone it locally.
+After you forked one of the two repositories, rename it to something like `chocolatey-packages` (on GitHub - go into Settings, Repository name and rename), clone it locally and follow the instructions in their README.
 
 See sidebar for topics and feel free to contribute ( any user can edit the wiki ).
 
