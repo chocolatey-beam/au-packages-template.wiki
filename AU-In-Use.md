@@ -22,6 +22,7 @@ This information is important for two reasons:
 - [joachimschmidt557](/joachimschmidt557/chocolatey-packages-manual-automatic) - [report](https://gist.github.com/joachimschmidt557/8a2f24b529db5159a7c189c3b4ccd9a4)
 - [mkevenaar](/mkevenaar/chocolatey-packages) - [report](https://gist.github.com/mkevenaar/675e3f672bda54270f8d7f5415f9374d)
 - [chtof](https://gist.github.com/chtof/393704c64c2344f0f8e029cd57bebd2b)
+- [Xav83](/Xav83/chocolatey-packages) - [report](https://gist.github.com/Xav83/c4eb33a8aa993629f3d047747322e809)
 ---
 
 [Search for gist reports](https://gist.github.com/search?utf8=%E2%9C%93&q=Update-AUPackages)
