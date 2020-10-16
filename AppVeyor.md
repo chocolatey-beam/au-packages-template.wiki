@@ -58,7 +58,7 @@ which will trigger
 
 that will force update for given packages (equivalent to setting `$au_Force`). Invalid package names are ignored, stream and/or version is optional.
 
-Specifying a version (after a semicolon) is equivalent to setting `$au_Version` prior to running `update.ps1` for that package. Specifying a stream (after a backslash) is equivalent to setting `$au_IncludeStream`. If both stream and version are specified, the stream must be first.
+Specifying a version (after a colon) is equivalent to setting `$au_Version` prior to running `update.ps1` for that package. Specifying a stream (after a backslash) is equivalent to setting `$au_IncludeStream`. If both stream and version are specified, the stream must be first. If a stream is not specified for a package with streams, the first stream returned from `au_GetLatest` will be processed.
 
 If a package is specified multiple times in the command (possibly with different versions and/or streams), no error will be displayed, but **only the last entry will be used**. This is an easy trap to fall into when wanting to publish several streams of a package; it must be done with each stream in a separate commit.
 
