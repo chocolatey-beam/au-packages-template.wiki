@@ -44,17 +44,23 @@ You will be able to run this test manually or as a scheduled build. You can link
 
 You can send commands to build server using specific keywords on the first line of the commit message.
 
+**NOTE**: These commands are handled by the `.appveyor.yml` and `update_all.ps1` files in your repository. Please check the [template repository](https://github.com/majkinetor/au-packages-template/) from time to time to see if any new features were added to those files. You will need to replicate any such additions manually to your repository. If you copied those files a long time ago and never updated them, some functions described here may behave differently or not work at all.
+
 ### Forcing update of set of packages
 
 You can force update of specific packages by sending specially crafted commit message keyword:
 
-    git commit -m '[AU pkg1 pkg2:ver2 ... pkgN ]' --allow-empty
+    git commit -m '[AU pkg1 pkg2:ver2 pkg3\stream3 pkg4\stream4:ver4 ... pkgN ]' --allow-empty
 
 which will trigger
 
     ./update_all.ps1 -ForcedPackages 'pkg1 pkg2:ver2 ...'
 
-that will force update for given packages. Invalid package names are ignored and version is optional.
+that will force update for given packages (equivalent to setting `$au_Force`). Invalid package names are ignored, stream and/or version is optional.
+
+Specifying a version (after a semicolon) is equivalent to setting `$au_Version` prior to running `update.ps1` for that package. Specifying a stream (after a backslash) is equivalent to setting `$au_IncludeStream`. If both stream and version are specified, the stream must be first.
+
+If a package is specified multiple times in the command (possibly with different versions and/or streams), no error will be displayed, but **only the last entry will be used**. This is an easy trap to fall into when wanting to publish several streams of a package; it must be done with each stream in a separate commit.
 
 **NOTE**: In order for this NOT to produce and push a chocolatey package with version set to [fixed choco notation](https://github.com/majkinetor/au#force-update) you need to set the package version to lower then current `RemoteVersion` (`0.0` for example). On the other hand, if you want the fix notation, you should set the package version equal to `RemoteVersion`.
 
@@ -64,7 +70,9 @@ You can push any package on any repository path using simple push command:
 
     git commit -m '[PUSH pkg1 pkg2 ... pkgN ]' --allow-empty
 
-This will `choco pack` the package and use AU function `Push-Package` to publish it to the community repository. You are responsible for setting correct nuspec version. This will not invoke AU updater at all and will simply exit after each package is pushed. No report is available, build output should be enough. Invalid package names produce warnings but build will not fail.
+This will `choco pack` the package and use AU function `Push-Package` to publish it to the community repository. You are responsible for setting correct nuspec version. Prior to pushing, the `update.ps1` script will be invoked if it exists in the package directory. No report is available, build output should be enough. Invalid package names produce warnings but build will not fail.
+
+Unlike `[AU ...]`, this command accepts only package ids, without any additions such as version or stream.
 
 ## Notes
 
