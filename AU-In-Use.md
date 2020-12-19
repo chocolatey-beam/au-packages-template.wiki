@@ -25,6 +25,7 @@ This information is important for two reasons:
 - [Xav83](/Xav83/chocolatey-packages) - [report](https://gist.github.com/Xav83/c4eb33a8aa993629f3d047747322e809)
 - [dgalbraith](https://github.com/dgalbraith/chocolatey-packages) - [report](https://gist.github.com/dgalbraith/aef61e2663a09f3dfdfa40482177e040)
 - [peterjohnsonme](https://github.com/peterjohnsonme/chocolatey-packages) - [report](https://gist.github.com/peterjohnsonme/8f131672f10ddadd06eac53ae5fff3ce)
+- [TheCakeIsNaOH](https://github.com/TheCakeIsNaOH/chocolatey-packages) - [report](https://gist.github.com/TheCakeIsNaOH/ce0572a342ee6b22e44239db8c54f8b1)
 ---
 
 [Search for gist reports](https://gist.github.com/search?utf8=%E2%9C%93&q=Update-AUPackages)
