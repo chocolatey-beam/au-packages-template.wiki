@@ -13,7 +13,7 @@ This information is important for two reasons:
 - [jtcmedias](/jtcmedia/chocolatey-packages) - [report](https://gist.github.com/jtcmedia/8abc37a8c3b020ffdd9704a810331790)
 - [majkinetor](/majkinetor/au-packages) - [report](https://gist.github.com/majkinetor/a700c70b8847b29ebb1c918d47ee4eb1)
 - [pascalberger](/pascalberger/chocolatey-packages) - [report](https://gist.github.com/pascalberger/95bd06a2adf814823623f01cf4a7f871)
-- [sippi90](/sippi90/chocolateyautomaticpackages) - [report](https://gist.github.com/sippi90/a80d008be848e4754c459284f24be9fa)
+- [SebastianK](/SebastianK90/chocolateyautomaticpackages) - [report](https://gist.github.com/SebastianK90/a80d008be848e4754c459284f24be9fa)
 - [mikecole](/mikecole/chocolatey-packages) - [report](https://gist.github.com/fc383d2a7d15fa7825ca98990d04357a)
 - [BBTSoftwareAG](/BBTSoftwareAG/chocolatey-packages) - [report](https://gist.github.com/bbt-bot/b601bc1e0835054f4df23310100983ee)
 - [Thilas](/Thilas/chocolatey-packages) - [report](https://gist.github.com/Thilas/c09573f2f23bc2aa904d90ff63de2cfe)
