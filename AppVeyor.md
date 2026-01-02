@@ -2,7 +2,12 @@ You can make Chocolatey-AU updater run on AppVeyor.
 
 For this to work you must create account and then create the `.appveyor.yml` file in the package repository root. Chocolatey-AU provides an AppVeyor [build template](https://github.com/chocolatey-beam/au-packages-template/blob/master/.appveyor.yml) that you can use to quickly get started.
 
-            [Setup](#setup)  -  [Setting up the force test](#setting-up-the-force-test-project-optional)  -  [Sending commands to AppVeyor](#sending-commands-to-appveyor)  -  [Notes](#notes)
+
+**Contents:**
+- [Setup](#setup)
+- [Setting up the force test](#setting-up-the-force-test-project-optional)
+- [Sending commands to AppVeyor](#sending-commands-to-appveyor)
+- [Notes](#notes)
 
 
 ## Setup
@@ -31,7 +36,7 @@ Go to your Github repository settings - _Repository Settings -> Webhooks_ - and 
 
 You may want to periodically invoke the force test of all or subset of packages. In this test, all packages are forced with push disabled and we can see how the packages behave during complete update procedure. 
 
-This run is done by the script [test_all.ps1]() in the repository root and it runs within its own project. This project uses the same `.appveyor.yml` so its very quick to setup once the first project is created and set:
+This run is done by the script `Test-Packages.ps1` in the repository root and it runs within its own project. This project uses the same `.appveyor.yml` so its very quick to setup once the first project is created and set:
 
 1. **Create a new AppVeyor project** that connects to the same repository and add `test` somewhere in its name - for example, name it **au-packages Force Test**. The word _test_ in the project name will be seen when build runs and appropriate code will be executed.
 1. Create **a new gist** that will hold test results and set [environment variable](https://github.com/chocolatey-beam/au-packages-template/wiki#environment-variables) `gist_id_test`.

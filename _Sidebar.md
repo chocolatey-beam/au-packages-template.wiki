@@ -1,6 +1,7 @@
  - [[Home|Home]]
  - [[Chocolatey-AU In Use|Chocolatey-AU-In-Use]]
  - [[Chocolatey-AU With Appveyor|Appveyor]]
+ - [[Chocolatey-AU With GitHub Actions|GitHub-Actions]]
  - [[Troubleshooting|Troubleshooting]]
 
 #### Function & Variable Reference
