@@ -1,11 +1,11 @@
-Welcome to AU wiki.
+Welcome to Chocolatey-AU wiki.
 
-To start using AU quickly you can use one of the following:
+To start using Chocolatey-AU quickly you can use one of the following:
 
 * Fork https://github.com/chocolatey-beam/au-packages-template
 This repository contains everything you need to quickly get started running your updater locally and/or with AppVeyor or GitHub Actions.
 * Fork https://github.com/chocolatey/chocolatey-packages-template
-This repository may be used by people who already have existing automatic packages using [Ketarin](https://chocolatey.org/packages/ketarin)/[ChocolateyPackageUpdater](https://chocolatey.org/packages/chocolateypackageupdater) combo and want to keep them or migrate them to AU. It contains tools that are not required when using AU.
+This repository may be used by people who already have existing automatic packages using [Ketarin](https://chocolatey.org/packages/ketarin)/[ChocolateyPackageUpdater](https://chocolatey.org/packages/chocolateypackageupdater) combo and want to keep them or migrate them to Chocolatey-AU. It contains tools that are not required when using Chocolatey-AU.
 
 After you forked one of the two repositories, rename it to something like `chocolatey-packages` (on GitHub - go into Settings, Repository name and rename), clone it locally and follow the instructions in their README.
 
@@ -13,7 +13,7 @@ See sidebar for topics and feel free to contribute ( any user can edit the wiki 
 
 ## Environment variables
 
-In [default template](https://github.com/chocolatey-beam/au-packages-template) AU uses few environment variables to configure AU update options. Those variables are set in two places, depending on where you run the updater. You can currently run the updater either on your own machine (local run) or using AppVeyor/GitHub Actions.
+In [default template](https://github.com/chocolatey-beam/au-packages-template) Chocolatey-AU uses few environment variables to configure Chocolatey-AU update options. Those variables are set in two places, depending on where you run the updater. You can currently run the updater either on your own machine (local run) or using AppVeyor/GitHub Actions.
 
 ### Local run
 

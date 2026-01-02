@@ -1,7 +1,7 @@
-The following page contains the list of several package maintainers which are using the AU framework. Feel free to edit this page and add a link to your AU package repository here.
+The following page contains the list of several package maintainers which are using the Chocolatey-AU framework. Feel free to edit this page and add a link to your Chocolatey-AU package repository here.
 
 This information is important for two reasons:
-- if you stop to maintain packages in the future, somebody else using AU can just move your AU package to his own repository and it will work.
+- if you stop to maintain packages in the future, somebody else using Chocolatey-AU can just move your Chocolatey-AU package to his own repository and it will work.
 - other people can learn from your code.
 
 ## Users

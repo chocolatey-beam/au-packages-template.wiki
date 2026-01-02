@@ -1,6 +1,6 @@
  - [[Home|Home]]
- - [[AU In Use|AU-In-Use]]
- - [[AU With Appveyor|Appveyor]]
+ - [[Chocolatey-AU In Use|Chocolatey-AU-In-Use]]
+ - [[Chocolatey-AU With Appveyor|Appveyor]]
  - [[Troubleshooting|Troubleshooting]]
 
 #### Function & Variable Reference

@@ -16,7 +16,7 @@
     Function Update-AUPackages will iterate over update.ps1 scripts and execute each. If it detects
     that a package is updated it will push it to the Chocolatey community repository.
     
-    The function will look for AU packages in the directory pointed to by the global variable au_root
+    The function will look for Chocolatey-AU packages in the directory pointed to by the global variable au_root
     or in the current directory if mentioned variable is not set.
     
     For the push to work, specify your API key in the file 'api_key' in the script's directory or use
@@ -45,10 +45,10 @@
           PluginPath        - Additional path to look for user plugins. If not set only module integrated plugins will work
         
           Plugin            - Any HashTable key will be treated as plugin with the same name as the option name.
-                              A script with that name will be searched for in the AU module path and user specified path.
+                              A script with that name will be searched for in the Chocolatey-AU module path and user specified path.
                               If script is found, it will be called with splatted HashTable passed as plugin parameters.
         
-                              To list default AU plugins run:
+                              To list default Chocolatey-AU plugins run:
         
                                     ls "$(Split-Path (gmo au -list).Path)\Plugins\*.ps1"
         

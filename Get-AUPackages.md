@@ -4,7 +4,7 @@
     Get-AUPackages
     
 ## SYNOPSIS
-    Get AU packages
+    Get Chocolatey-AU packages
     
     
 ## SYNTAX
