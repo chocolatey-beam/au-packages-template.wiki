@@ -1,6 +1,6 @@
 You can make Chocolatey-AU updater run on AppVeyor. 
 
-For this to work you must create account and then create the `.appveyor.yml` file in the package repository root. Chocolatey-AU provides an AppVeyor [build template](https://github.com/majkinetor/au-packages-template/blob/master/.appveyor.yml) that you can use to quickly get started.
+For this to work you must create account and then create the `.appveyor.yml` file in the package repository root. Chocolatey-AU provides an AppVeyor [build template](https://github.com/chocolatey-beam/au-packages-template/blob/master/.appveyor.yml) that you can use to quickly get started.
 
             [Setup](#setup)  -  [Setting up the force test](#setting-up-the-force-test-project-optional)  -  [Sending commands to AppVeyor](#sending-commands-to-appveyor)  -  [Notes](#notes)
 
@@ -14,7 +14,7 @@ For this to work you must create account and then create the `.appveyor.yml` fil
     * Ensure _Skip branches without appveyor.yml_ is checked.
     * Click Save.
 
-This is enough to make AppVeyor run the build. However, if you want it to use all Chocolatey-AU plugins you need to set few **[environment variables](https://github.com/majkinetor/au/wiki#environment-variables)**. Edit [appveyor.yml environment](https://github.com/majkinetor/au-packages-template/blob/master/.appveyor.yml#L13-L44) and create [secure variables](https://www.appveyor.com/docs/build-configuration/#secure-variables). Go to [encrypt tool](https://ci.appveyor.com/tools/encrypt) and log in, then:
+This is enough to make AppVeyor run the build. However, if you want it to use all Chocolatey-AU plugins you need to set few **[environment variables](https://github.com/chocolatey-community/chocolatey-au/wiki#environment-variables)**. Edit [appveyor.yml environment](https://github.com/chocolatey-beam/au-packages-template/blob/master/.appveyor.yml#L13-L44) and create [secure variables](https://www.appveyor.com/docs/build-configuration/#secure-variables). Go to [encrypt tool](https://ci.appveyor.com/tools/encrypt) and log in, then:
 
 * **Get encrypted values** for
   * Github password or api token (only if you use non anonymous Gist and/or Git plugins).
@@ -62,7 +62,7 @@ Specifying a version (after a colon) is equivalent to setting `$au_Version` prio
 
 If a package is specified multiple times in the command (possibly with different versions and/or streams), no error will be displayed, but **only the last entry will be used**. This is an easy trap to fall into when wanting to publish several streams of a package; it must be done with each stream in a separate commit.
 
-**NOTE**: In order for this NOT to produce and push a chocolatey package with version set to [fixed choco notation](https://github.com/majkinetor/au#force-update) you need to set the package version to lower then current `RemoteVersion` (`0.0` for example). On the other hand, if you want the fix notation, you should set the package version equal to `RemoteVersion`.
+**NOTE**: In order for this NOT to produce and push a chocolatey package with version set to [fixed choco notation](https://github.com/chocolatey-community/chocolatey-au#force-update) you need to set the package version to lower then current `RemoteVersion` (`0.0` for example). On the other hand, if you want the fix notation, you should set the package version equal to `RemoteVersion`.
 
 ### Pushing specific automatic or manual packages
 
@@ -76,6 +76,6 @@ Unlike `[Chocolatey-AU ...]`, this command accepts only package ids, without any
 
 ## Notes
 
-* If you don't want to always use the latest Chocolatey-AU release you can specify the [Chocolatey-AU version in the appveyor.yml](https://github.com/majkinetor/au-packages-template/blob/master/.appveyor.yml#L14) that you want to use.
+* If you don't want to always use the latest Chocolatey-AU release you can specify the [Chocolatey-AU version in the appveyor.yml](https://github.com/chocolatey-beam/au-packages-template/blob/master/.appveyor.yml#L14) that you want to use.
 * AppVeyor secrets are not decrypted on branches which means some of the Chocolatey-AU features do not work on branches (for example gist plugin).
 
